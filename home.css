@@ -1,0 +1,116 @@
+/* Home Page Dashboard CSS */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    display: flex;
+  }
+  
+  /* Sidebar */
+  .sidebar {
+    width: 240px;
+    background: #1a1a2e;
+    color: #fff;
+    height: 100vh;
+    font-size: 18px;
+    position: fixed;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  
+  .sidebar h2 {
+    margin: 0 0 30px;
+    text-align: center;
+    font-size: 22px;
+    color: #ffcc29;
+  }
+  
+  .sidebar a {
+    display: block;
+    color: #bbb;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    transition: 0.3s;
+  }
+  
+  .sidebar a:hover,
+  .sidebar a.active {
+    background: #16213e;
+    color: #fff;
+  }
+  
+  /* Main content */
+  .main-content {
+    margin-left: 260px;
+    padding: 20px;
+    flex: 1;
+  }
+  
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+  
+  header h1 {
+    font-size: 26px;
+    color: #1a1a2e;
+  }
+  
+  header #date {
+    font-size: 14px;
+    color: #777;
+  }
+  
+  /* Cards */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+  }
+  
+  .card {
+    background: #ffcc29;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+
+  opacity: 0;
+  transform: translateY(30px);
+  animation: cardFadeIn 0.6s forwards;
+
+.card:nth-child(1) { animation-delay: 0.1s; }
+.card:nth-child(2) { animation-delay: 0.3s; }
+.card:nth-child(3) { animation-delay: 0.5s; }
+.card:nth-child(4) { animation-delay: 0.7s; }
+
+@keyframes cardFadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ...existing code... */
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .card h3 {
+    margin-top: 0;
+    color: #16213e;
+  }
+  
+  .card p {
+    font-size: 14px;
+    color: #555;
+  }
+  

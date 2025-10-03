@@ -1,0 +1,297 @@
+/* Shared CSS for About, Projects, Experience, Contact */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    display: flex;
+    /* Add this to prevent unwanted overflow */
+    min-width: 320px;
+    overflow-x: hidden;
+  }
+  
+  /* Sidebar */
+  .sidebar {
+    width: 240px;
+    background: #1a1a2e;
+    color: #fff;
+    font-size: 18px;
+    height: 100vh;
+    position: fixed;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  
+  .sidebar h2 {
+    margin: 0 0 30px;
+    text-align: center;
+    font-size: 22px;
+    color: #ffcc29;
+  }
+  
+  .sidebar a,
+  .sidebar .dashboard-link {
+    font-size: 18px; /* Ensure dashboard link matches sidebar link font size */
+    font-family: inherit;
+    font-weight: normal;
+  }
+  
+  .sidebar a {
+    display: block;
+    color: #bbb;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    transition: 0.3s;
+  }
+  
+  .sidebar a:hover,
+  .sidebar a.active {
+    background: #16213e;
+    color: #fff;
+  }
+  
+  /* Main content */
+  .main-content {
+    margin-left: 260px;
+    padding: 20px;
+    flex: 1;
+    /* Prevent horizontal overflow glitch */
+    overflow-x: auto;
+  }
+  
+  header h1 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #1a1a2e;
+  }
+  
+  /* Sections */
+  section {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    line-height: 1.6;
+  }
+  
+  section p,
+  section li {
+    font-size: 15px;
+    color: #444;
+  }
+  
+  /* About Page Image */
+/* About Section */
+.about-section {
+    display: flex;                 /* put text + image side by side */
+    flex-direction: row;           /* horizontal layout */
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .about-text {
+    flex: 1;                       /* text takes up half */
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+  }
+  
+  .about-text h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #222;
+  }
+  
+  .about-image {
+    flex: 0 0 300px;               /* fixed width for image container */
+    display: flex;
+    justify-content: center;
+  }
+  
+  .about-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    border: 4px solid #ffcc29;     /* frame border */
+  }
+  
+/* Skills Section */
+.skills-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    list-style: none;
+    margin-top: 30px;
+  }
+  
+  .skill {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+  }
+  
+  .skill:hover {
+    transform: translateY(-5px);
+  }
+  
+  .skill h3 {
+    margin-bottom: 15px;
+    color: #222;
+    font-size: 20px;
+    border-bottom: 2px solid #ffcc29;
+    padding-bottom: 6px;
+  }
+  
+  .skill ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .skill ul li {
+    padding: 8px 0;
+    font-size: 15px;
+    color: #333;
+  }
+  
+  /* Skills Row */
+.skills-row {
+  display: block;
+  margin-top: 30px;
+}
+.skills-row .card {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto 30px auto;
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background: #fff;                /* Box background */
+  border: 2px solid #ffcc29;       /* Box border */
+  border-radius: 12px;             /* Rounded corners */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.10); /* Box shadow */
+  padding: 20px;                   /* Inner spacing */
+}
+  
+  /* Contact Form */
+
+/* Contact Form Centering */
+.contact-section {
+    display: flex;
+    font-size: 20px;
+    justify-content: center;   /* center horizontally */
+    align-items: center;       /* center vertically */
+    min-height: 80vh;          /* push form into the middle of the page */
+  }
+  
+  /* The form as a box */
+  .contact-section form {
+    width: 100%;
+    max-width: 500px;          /* keeps form box from being too wide */
+    background: #fff;          /* white box */
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.50); /* shadow = box effect */
+  
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Labels */
+  .contact-section form label {
+    font-weight: bold;
+    margin-bottom: 6px;
+  }
+  
+  /* Inputs and textarea */
+  .contact-section form input,
+  .contact-section form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  /* Button */
+  .contact-section form button {
+    background: #ffcc29;
+    border: none;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .contact-section form button:hover {
+    background: #e6b800;
+  }
+  
+  /* Intro Section */
+.intro-section {
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  text-align: center;
+  margin-bottom: 30px;
+}
+.intro-section h1 {
+  font-size: 36px;
+  color: #1a1a2e;
+  margin-bottom: 10px;
+}
+.intro-section .subtitle {
+  font-size: 22px;
+  color: #ffcc29;
+  margin-bottom: 18px;
+}
+.intro-section p {
+  font-size: 17px;
+  color: #444;
+  margin-bottom: 22px;
+}
+.cta-btn {
+  display: inline-block;
+  background: #ffcc29;
+  color: #222;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+.cta-btn:hover {
+  background: #e6b800;
+}
+
+/* Responsive fix for sidebar/main-content layout glitch */
+@media (max-width: 800px) {
+    body {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 10px 0;
+    }
+    .main-content {
+        margin-left: 0;
+        padding: 10px;
+    }
+  }
